@@ -1,4 +1,4 @@
-# NOAA Data Pipeline 
+ 
 ### _by Nick Ziolkowski under the direction of Dr. Gloria Degrandi-Hoffman_
 
 Module meant to handle data from the ISD/CDO hourly weather database. 
